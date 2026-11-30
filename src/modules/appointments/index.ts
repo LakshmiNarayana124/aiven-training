@@ -1,0 +1,1 @@
+export { appointmentsService } from "./service";
