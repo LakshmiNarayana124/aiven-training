@@ -1,7 +1,7 @@
 {
-  "name": "@prisma/adapter-pg",
+  "name": "@prisma/driver-adapter-utils",
   "version": "6.19.3",
-  "description": "Prisma's driver adapter for \"pg\"",
+  "description": "Internal set of utilities and types for Prisma's driver adapters.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
@@ -20,28 +20,21 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/prisma/prisma.git",
-    "directory": "packages/adapter-pg"
+    "directory": "packages/driver-adapter-utils"
   },
   "files": [
     "dist",
     "README.md"
   ],
   "keywords": [],
-  "author": "Tom Houlé <houle@prisma.io>",
+  "author": "Alberto Schiabel <schiabel@prisma.io>",
   "license": "Apache-2.0",
   "sideEffects": false,
   "dependencies": {
-    "postgres-array": "3.0.4",
-    "pg": "^8.11.3",
-    "@prisma/driver-adapter-utils": "6.19.3"
-  },
-  "devDependencies": {
-    "@types/pg": "8.11.11",
     "@prisma/debug": "6.19.3"
   },
   "scripts": {
     "dev": "DEV=true tsx helpers/build.ts",
-    "build": "tsx helpers/build.ts",
-    "test": "vitest run"
+    "build": "tsx helpers/build.ts"
   }
 }
